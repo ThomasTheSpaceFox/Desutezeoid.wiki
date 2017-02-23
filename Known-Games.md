@@ -4,6 +4,7 @@
 
 ### Rhennevad Escape
 * status: In development.
+* theme: Island escape.
 * wiki: https://github.com/ThomasTheSpaceFox/Rhennevad_Escape/wiki
 * github: https://github.com/ThomasTheSpaceFox/Rhennevad_Escape
 

@@ -1,5 +1,5 @@
 # Desutezeoid
-an arbitrary, XML-driven, point and click engine.
+an arbitrary, XML-driven, point and click adventure game engine.
 
 written in python and pygame.
 
@@ -8,7 +8,7 @@ written in python and pygame.
 [[Known Plugins|Known-Plugins]]
 
 ### features
-* builtin ui functions such as "uipop", a useful popup dialog tool with image support, and ok and yes/no modes, and "uimenu" a useful menu dialog tool.
+* builtin Ok, Yes/No, and menu dialogs. with colorization, size, and even image support. (except for the menu)
 * many engine config options and page config options to customize how the engine looks and behaves.
 * SDL graphics via pygame
 * music and sound support
